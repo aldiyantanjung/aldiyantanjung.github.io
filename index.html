@@ -46,7 +46,7 @@
       "url": "https://aldiyantanjung.github.io/",
       "name": "Aldiyan Muhammad Tanjung | QA Engineer, Security Testing",
       "isPartOf": { "@id": "https://aldiyantanjung.github.io/#website" },
-      "dateModified": "2026-12-23T00:00:00+07:00",
+      "dateModified": "2026-12-24T00:00:00+07:00",
       "mainEntity": { "@id": "https://aldiyantanjung.github.io/#person" }
     },
     {
@@ -83,7 +83,6 @@
       "knowsLanguage": ["Indonesian", "English"],
       "hasCredential": [
         { "@type": "EducationalOccupationalCredential", "name": "Playwright API & UI Test Automation with Python and Pytest", "recognizedBy": { "@type": "Organization", "name": "Dunia Coding" } },
-        { "@type": "EducationalOccupationalCredential", "name": "Introduction to Testing AI-Powered Systems", "recognizedBy": { "@type": "Organization", "name": "Testlio" } },
         { "@type": "EducationalOccupationalCredential", "name": "Setting a Foundation for Successful Test Automation", "recognizedBy": { "@type": "Organization", "name": "Test Automation University" } },
         { "@type": "EducationalOccupationalCredential", "name": "Scrum Fundamentals Certified (SFC)", "recognizedBy": { "@type": "Organization", "name": "SCRUMstudy" } },
         { "@type": "EducationalOccupationalCredential", "name": "CCNA Cyber Operations Associate", "recognizedBy": { "@type": "Organization", "name": "Cisco" } },
@@ -187,6 +186,20 @@
   .project .meta{margin-top:2px}
   .project video{width:100%;margin-top:12px;border-radius:4px;background:#000}
   .project .links{margin-top:8px;font-size:.95rem}
+  .project-media{position:relative;margin-top:16px;overflow:hidden;border-radius:4px;background:#0d1f1a}
+  .project-media img,.project-media-button img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .3s ease}
+  .project-media-button{display:block;width:100%;padding:0;border:0;cursor:pointer;text-align:left}
+  .project:hover .project-media img{transform:scale(1.03)}
+  .play-badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;background:rgba(242,244,240,.96);color:var(--pine);display:grid;place-items:center;font-size:28px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+  .media-label{position:absolute;left:16px;bottom:16px;background:rgba(16,36,29,.88);color:var(--panel-text);font-family:var(--display);font-size:.9rem;font-weight:700;padding:8px 12px;border-radius:2px}
+  .video-dialog{border:0;padding:0;background:transparent;max-width:min(1000px,92vw);width:100%}
+  .video-dialog::backdrop{background:rgba(12,22,18,.84)}
+  .video-dialog-inner{position:relative;background:var(--ground);color:var(--ink);padding:18px;border-radius:6px;box-shadow:0 24px 80px rgba(0,0,0,.35)}
+  .video-dialog h3{margin:0 0 12px;font-size:1.2rem;color:var(--pine)}
+  .video-dialog video{width:100%;aspect-ratio:16/9;background:#000;border-radius:4px;display:block}
+  .video-dialog-note{margin:10px 0 0;color:var(--muted);font-size:.95rem}
+  .video-dialog-close{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(242,244,240,.94);color:var(--pine);font-size:1.6rem;line-height:1;cursor:pointer}
+  .video-dialog-close:hover{background:var(--marker)}
   .project.soon h3{color:var(--muted)}
 
   .contact-list{margin-top:28px}
@@ -336,7 +349,6 @@
         <p class="intro">Selected courses and certifications. The full list is on <a href="https://www.linkedin.com/in/aldiyanmt/details/featured/" rel="noopener">LinkedIn</a>.</p>
         <ul class="certs">
           <li><span class="name">Playwright API &amp; UI Test Automation with Python and Pytest</span><span class="meta">Dunia Coding, 2026</span></li>
-          <li><span class="name">Introduction to Testing AI-Powered Systems</span><span class="meta">Testlio, 2026</span></li>
           <li><span class="name">Setting a Foundation for Successful Test Automation</span><span class="meta">Test Automation University, 2025</span></li>
           <li><span class="name">Scrum Fundamentals Certified (SFC)</span><span class="meta">SCRUMstudy, 2025</span></li>
           <li><span class="name">CCNA Cyber Operations Associate</span><span class="meta">Cisco, 2021</span></li>
@@ -354,21 +366,28 @@
           <h3><a href="https://github.com/aldiyantanjung/qa-ecommerce-testing-portfolio" rel="noopener">QA E-Commerce Testing Portfolio</a></h3>
           <p class="meta">Manual testing, API testing, test automation</p>
           <p>A QA project covering manual test cases, API testing with Postman, and UI test automation with Selenium and Java.</p>
+          <div class="project-media">
+            <img src="thumb-qa.jpg" alt="QA E-Commerce portfolio thumbnail">
+          </div>
         </article>
         <article class="project">
           <h3><a href="https://github.com/aldiyantanjung/saucedemo-ui-tests" rel="noopener">UI Test Automation with Playwright</a></h3>
           <p class="meta">Playwright, Python, pytest, Page Object Model</p>
           <p>UI test suite for SauceDemo with 19 tests: 18 passing and 1 documented xfail for a known SauceDemo image bug. Includes GitHub Actions CI.</p>
-          <video controls preload="metadata" poster="title_card.png" style="width:100%;margin-top:12px;border-radius:4px;background:#000">
-            <source src="saucedemo-demo.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
+          <button class="project-media project-media-button" type="button" data-open-video aria-label="Play the SauceDemo demo video">
+            <img src="title_card.png" alt="SauceDemo demo video thumbnail">
+            <span class="play-badge" aria-hidden="true">▶</span>
+            <span class="media-label">Watch demo · 17s</span>
+          </button>
           <p class="meta links"><a href="https://github.com/aldiyantanjung/saucedemo-ui-tests" rel="noopener">View v1 repo</a> · <a href="https://github.com/aldiyantanjung/saucedemo-ui-tests-v2" rel="noopener">View clean v2</a> · <a href="saucedemo-demo.mp4" download>Download video</a></p>
         </article>
         <article class="project">
           <h3><a href="https://github.com/aldiyantanjung/api-test-automation-playwright" rel="noopener">API Test Automation with Playwright</a></h3>
           <p class="meta">Playwright API client, Python, pytest</p>
           <p>REST API suite with 14 passing tests covering CRUD, filtering, validation, and response headers.</p>
+          <div class="project-media">
+            <img src="thumb-api.jpg" alt="API test automation portfolio thumbnail">
+          </div>
         </article>
       </div>
     </div>
@@ -393,9 +412,50 @@
   </section>
 </main>
 
+<dialog id="videoDialog" class="video-dialog" aria-labelledby="videoDialogTitle">
+  <div class="video-dialog-inner">
+    <button class="video-dialog-close" id="videoDialogClose" type="button" aria-label="Close video">×</button>
+    <h3 id="videoDialogTitle">SauceDemo UI Test — Demo Video</h3>
+    <video id="videoDialogVideo" controls autoplay playsinline poster="title_card.png">
+      <source src="saucedemo-demo.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <p class="video-dialog-note">17 seconds · login, add to cart, and checkout.</p>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  const dialog = document.getElementById('videoDialog');
+  const openButton = document.querySelector('[data-open-video]');
+  const video = document.getElementById('videoDialogVideo');
+  const closeButton = document.getElementById('videoDialogClose');
+  if (!dialog || !openButton || !video) return;
+
+  function openVideo() {
+    video.currentTime = 0;
+    dialog.showModal();
+    document.body.style.overflow = 'hidden';
+    video.play().catch(function () {});
+  }
+
+  function closeVideo() {
+    if (dialog.open) dialog.close();
+  }
+
+  openButton.addEventListener('click', openVideo);
+  closeButton.addEventListener('click', closeVideo);
+  dialog.addEventListener('close', function () {
+    video.pause();
+    video.currentTime = 0;
+    document.body.style.overflow = '';
+  });
+})();
+</script>
+
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 Aldiyan Muhammad Tanjung. Last updated <time datetime="2026-12-23">December 2026</time>.</p>
+    <p>&copy; 2026 Aldiyan Muhammad Tanjung. Last updated <time datetime="2026-12-24">December 2026</time>.</p>
   </div>
 </footer>
 </body>
