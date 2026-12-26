@@ -12,16 +12,20 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aldiyan Muhammad Tanjung">
-<meta property="og:title" content="Aldiyan Muhammad Tanjung | QA Engineer">
+<meta property="og:title" content="Aldiyan Muhammad Tanjung | QA Engineer, Security Testing">
 <meta property="og:description" content="QA engineer with 6+ years in IT. Manual and security testing, Playwright automation, and ISO 27001:2022 audit evidence. Open to relocate worldwide.">
 <meta property="og:url" content="https://aldiyantanjung.github.io/">
-<meta property="og:image" content="https://aldiyantanjung.github.io/profile.jpg">
-<meta property="og:image:alt" content="Portrait of Aldiyan Muhammad Tanjung">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Aldiyan Muhammad Tanjung | QA Engineer">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://aldiyantanjung.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Aldiyan Muhammad Tanjung, QA Engineer, Security Testing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aldiyan Muhammad Tanjung | QA Engineer, Security Testing">
 <meta name="twitter:description" content="QA engineer with 6+ years in IT. Manual and security testing, Playwright automation, and ISO 27001:2022 audit evidence. Open to relocate worldwide.">
-<meta name="twitter:image" content="https://aldiyantanjung.github.io/profile.jpg">
-<meta name="twitter:image:alt" content="Portrait of Aldiyan Muhammad Tanjung">
+<meta name="twitter:image" content="https://aldiyantanjung.github.io/og-image.png">
+<meta name="twitter:image:alt" content="Aldiyan Muhammad Tanjung, QA Engineer, Security Testing">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%2317372f'/><text x='50' y='64' font-size='40' font-family='Arial' font-weight='bold' fill='%23f2f4f0' text-anchor='middle'>AMT</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -192,6 +196,10 @@
   .project:hover .project-media img{transform:scale(1.03)}
   .play-badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;background:rgba(242,244,240,.96);color:var(--pine);display:grid;place-items:center;font-size:28px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
   .media-label{position:absolute;left:16px;bottom:16px;background:rgba(16,36,29,.88);color:var(--panel-text);font-family:var(--display);font-size:.9rem;font-weight:700;padding:8px 12px;border-radius:2px}
+  .badge{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:5px 10px;border:1px solid rgba(23,55,47,.22);border-radius:999px;background:rgba(23,55,47,.07);color:var(--pine);font-family:var(--display);font-size:.76rem;font-weight:700;letter-spacing:.045em;line-height:1;text-transform:uppercase}
+  .badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--marker);box-shadow:0 0 0 2px rgba(242,199,68,.25)}
+  .to-top{position:fixed;right:20px;bottom:20px;z-index:15;display:inline-flex;align-items:center;gap:8px;background:var(--pine);color:var(--panel-text);text-decoration:none;font-family:var(--display);font-weight:700;font-size:.9rem;padding:11px 16px;border-radius:999px;box-shadow:0 10px 30px rgba(15,36,29,.28)}
+  .to-top:hover{background:var(--marker);color:var(--ink)}
   .video-dialog{border:0;padding:0;background:transparent;max-width:min(1000px,92vw);width:100%}
   .video-dialog::backdrop{background:rgba(12,22,18,.84)}
   .video-dialog-inner{position:relative;background:var(--ground);color:var(--ink);padding:18px;border-radius:6px;box-shadow:0 24px 80px rgba(0,0,0,.35)}
@@ -218,6 +226,10 @@
     .section{padding:44px 0}
     .section-grid{grid-template-columns:minmax(0,1fr);gap:16px}
     .rows>div{grid-template-columns:minmax(0,1fr);gap:2px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{scroll-behavior:auto !important;transition-duration:.01ms !important;animation-duration:.01ms !important}
+    .project:hover .project-media img{transform:none}
   }
   @media print{
     .site-header,.skip,.actions{display:none}
@@ -365,17 +377,19 @@
         <article class="project">
           <h3><a href="https://github.com/aldiyantanjung/qa-ecommerce-testing-portfolio" rel="noopener">QA E-Commerce Testing Portfolio</a></h3>
           <p class="meta">Manual testing, API testing, test automation</p>
+          <span class="badge">4 passed · CI</span>
           <p>A QA project covering manual test cases, API testing with Postman, and UI test automation with Selenium and Java.</p>
           <div class="project-media">
-            <img src="thumb-qa.jpg" alt="QA E-Commerce portfolio thumbnail">
+            <img src="thumb-qa.jpg" alt="QA E-Commerce portfolio thumbnail" width="1200" height="675" loading="lazy" decoding="async">
           </div>
         </article>
         <article class="project">
           <h3><a href="https://github.com/aldiyantanjung/saucedemo-ui-tests" rel="noopener">UI Test Automation with Playwright</a></h3>
           <p class="meta">Playwright, Python, pytest, Page Object Model</p>
+          <span class="badge">18 passed · CI</span>
           <p>UI test suite for SauceDemo with 19 tests: 18 passing and 1 documented xfail for a known SauceDemo image bug. Includes GitHub Actions CI.</p>
           <button class="project-media project-media-button" type="button" data-open-video aria-label="Play the SauceDemo demo video">
-            <img src="title_card.png" alt="SauceDemo demo video thumbnail">
+            <img src="title_card.png" alt="SauceDemo demo video thumbnail" width="1920" height="1080" loading="lazy" decoding="async">
             <span class="play-badge" aria-hidden="true">▶</span>
             <span class="media-label">Watch demo · 17s</span>
           </button>
@@ -384,9 +398,10 @@
         <article class="project">
           <h3><a href="https://github.com/aldiyantanjung/api-test-automation-playwright" rel="noopener">API Test Automation with Playwright</a></h3>
           <p class="meta">Playwright API client, Python, pytest</p>
+          <span class="badge">14 passed · CI</span>
           <p>REST API suite with 14 passing tests covering CRUD, filtering, validation, and response headers.</p>
           <div class="project-media">
-            <img src="thumb-api.jpg" alt="API test automation portfolio thumbnail">
+            <img src="thumb-api.jpg" alt="API test automation portfolio thumbnail" width="1200" height="675" loading="lazy" decoding="async">
           </div>
         </article>
       </div>
@@ -403,7 +418,7 @@
             <div><dt>Email</dt><dd><a href="mailto:aldiyanmt97@gmail.com">aldiyanmt97@gmail.com</a></dd></div>
             <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/aldiyanmt/" rel="me noopener">linkedin.com/in/aldiyanmt</a></dd></div>
             <div><dt>GitHub</dt><dd><a href="https://github.com/aldiyantanjung" rel="me noopener">github.com/aldiyantanjung</a></dd></div>
-            <div><dt>CV</dt><dd><a href="resume.pdf" type="application/pdf">Download resume (PDF)</a></dd></div>
+            <div><dt>CV</dt><dd><a href="resume.pdf">English (PDF)</a> · <a href="resume_id.pdf">Bahasa Indonesia (PDF)</a></dd></div>
             <div><dt>Location</dt><dd>Jakarta, Indonesia</dd></div>
           </dl>
         </address>
@@ -458,5 +473,8 @@
     <p>&copy; 2026 Aldiyan Muhammad Tanjung. Last updated <time datetime="2026-12-24">December 2026</time>.</p>
   </div>
 </footer>
+
+<a class="to-top" href="#top" aria-label="Back to top">Back to top ↑</a>
+
 </body>
 </html>
