@@ -1,0 +1,5 @@
+# Public portfolio: all search engines are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://aldiyantanjung.github.io/sitemap.xml
